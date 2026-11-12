@@ -1,5 +1,6 @@
 <p align="center">
   <samp>
+    <a href="https://rijudevx.github.io">portfolio</a> .
     <a href="https://selegic.com">selegic</a> .
     <a href="https://crm.selegic.workers.dev">selegic crm</a> .
     <a href="https://doc-gen.selegic.workers.dev">doc gen</a> .
@@ -15,7 +16,7 @@ I'm a Senior Software Engineer at [Selegic](https://selegic.com) in Kolkata. I'm
 
 I architected [Selegic CRM](https://crm.selegic.workers.dev) from scratch and lead the team building on it.
 
-**I'm open to work**, on-site, hybrid, or remote. Say hi on [LinkedIn](https://www.linkedin.com/in/rijudevpurkayastha).
+**I'm open to work**, on-site, hybrid, or remote. More about me (and a few toys) at [rijudevx.github.io](https://rijudevx.github.io), or say hi on [LinkedIn](https://www.linkedin.com/in/rijudevpurkayastha).
 
 ## What I'm building
 
