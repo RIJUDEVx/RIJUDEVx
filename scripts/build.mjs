@@ -513,11 +513,15 @@ for (const f of existsSync(OUT_DIR) ? readdirSync(OUT_DIR) : []) {
 const ref = (id, theme) => `generated/${id}-${theme}.svg?v=${hashes[`${id}-${theme}.svg`]}`;
 
 // align="top" keeps each image flush with the next one, so the window edges join with no gap.
+// Widths are percentages of the 830 px design so every panel scales together with GitHub's
+// README column (735 px on a typical laptop). Floored so the three OSS cards never wrap.
+const pct = (px) => `${Math.floor((px / PAGE_W) * 10000) / 100}%`;
+
 function picture(id, alt, width) {
   return [
     '<picture>',
     `  <source media="(prefers-color-scheme: dark)" srcset="${ref(id, 'dark')}">`,
-    `  <img align="top" src="${ref(id, 'light')}" alt="${esc(alt)}" width="${width}">`,
+    `  <img align="top" src="${ref(id, 'light')}" alt="${esc(alt)}" width="${pct(width)}">`,
     '</picture>',
   ].join('\n');
 }
