@@ -1,8 +1,8 @@
 <div align="center">
 <a href="https://rijudevx.github.io">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/hero-dark.svg?v=e368b34c">
-  <img align="top" src="generated/hero-light.svg?v=156b7e76" alt="Riju Dev Purkayastha. Senior Software Engineer at Selegic. Backend-leaning full-stack engineer, about 5 years of shipping end to end: APIs, data models, web apps and native iOS apps. Bengaluru, India. open to work: Senior or Lead Full Stack / Backend roles, on-site, hybrid or remote." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="generated/hero-dark.svg?v=0a54e6ad">
+  <img align="top" src="generated/hero-light.svg?v=4179f444" alt="Riju Dev Purkayastha. Senior Software Engineer at Selegic. Backend-leaning full-stack engineer, about 5 years of shipping end to end: APIs, data models, web apps and native iOS apps. Bengaluru, India. open to work: Senior Full Stack / Backend roles, on-site, hybrid or remote." width="100%">
 </picture>
 </a>
 <picture>
@@ -61,7 +61,7 @@
 
 **Riju Dev Purkayastha**, Senior Software Engineer at Selegic in [Selegic](https://selegic.com), Bengaluru, India. Backend-leaning full-stack engineer, about 5 years of shipping end to end: APIs, data models, web apps and native iOS apps.
 
-**Open to work:** Senior or Lead Full Stack / Backend roles, on-site, hybrid or remote.
+**Open to work:** Senior Full Stack / Backend roles, on-site, hybrid or remote.
 
 ### Now building
 
