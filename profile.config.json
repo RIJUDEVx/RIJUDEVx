@@ -1,0 +1,119 @@
+{
+  "name": "Riju Dev Purkayastha",
+  "headline": "Senior Software Engineer at Selegic",
+  "summary": "Backend-leaning full-stack engineer, about 5 years of shipping end to end: APIs, data models, web apps and native iOS apps.",
+  "location": "Bengaluru, India",
+  "openToWork": {
+    "status": "open to work",
+    "roles": "Senior or Lead Full Stack / Backend roles",
+    "modes": "on-site, hybrid or remote"
+  },
+  "portfolio": "https://rijudevx.github.io",
+  "links": [
+    { "label": "portfolio", "url": "https://rijudevx.github.io" },
+    { "label": "linkedin", "url": "https://www.linkedin.com/in/rijudevpurkayastha" },
+    { "label": "x", "url": "https://x.com/RIJUDEVx" },
+    { "label": "github repos", "url": "https://github.com/RIJUDEVx?tab=repositories" }
+  ],
+  "fun": [
+    "Loves anime and cricket",
+    "I'd rather read the docs than books",
+    "I built a CRM from scratch, btw"
+  ],
+  "now": [
+    {
+      "id": "work-crm",
+      "name": "Selegic CRM",
+      "url": "https://crm.selegic.workers.dev",
+      "shownUrl": "crm.selegic.workers.dev",
+      "short": "Multi-tenant CRM on Cloudflare Workers and PostgreSQL, built from scratch. I lead the team building on it.",
+      "body": [
+        "Multi-tenant CRM built from scratch on Cloudflare Workers and PostgreSQL, a schema per workspace (Prisma and Kysely). Flows, formulas, CPQ, extensions and AI agents. I lead the team building on it.",
+        "Gen AI layer: chat over CRM records, an agent with permission-bound tools, proposals a person approves, and full-text search with pgvector for retrieval.",
+        "Server response time went from 2-7 s to under 0.3 s after merging the backend into one Cloudflare Worker."
+      ],
+      "tags": ["Cloudflare Workers", "PostgreSQL", "Prisma", "Kysely", "pgvector", "AI agents"]
+    },
+    {
+      "id": "work-docgen",
+      "name": "Doc Gen",
+      "url": "https://doc-gen.selegic.workers.dev",
+      "shownUrl": "doc-gen.selegic.workers.dev",
+      "short": "Templates to DOCX and PDF from a web editor, a public REST API, or inside Salesforce.",
+      "body": [
+        "Templates to DOCX and PDF, from a web editor, a public REST API, or inside Salesforce.",
+        "Rendering runs in a Python FastAPI service on Cloudflare Containers."
+      ],
+      "tags": ["Python", "FastAPI", "Cloudflare Containers", "REST API"]
+    },
+    {
+      "id": "work-internal",
+      "name": "Selegic Internal",
+      "url": "https://internal.selegic.com",
+      "shownUrl": "internal.selegic.com",
+      "short": "The team's time tracking and project management app, built end to end.",
+      "body": [
+        "The team's time tracking and project management app, built end to end."
+      ],
+      "tags": ["Time tracking", "Project management"]
+    }
+  ],
+  "oss": [
+    {
+      "id": "oss-cf-ci",
+      "name": "cf-ci",
+      "repo": "RIJUDEVx/cf-ci",
+      "url": "https://github.com/RIJUDEVx/cf-ci",
+      "meta": "Dec 2026, in progress. Sole author.",
+      "short": "Self-hosted CI on Cloudflare. Pipelines in Effect TypeScript, jobs on Cloudflare Containers. Early and experimental.",
+      "body": [
+        "Self-hosted CI on Cloudflare. Pipelines are written in Effect TypeScript in the repo, and jobs run on Cloudflare Containers.",
+        "Push, PR, schedule and webhook triggers, parallel steps, test splitting with flaky retry, caches, sealed secrets, network off by default.",
+        "In a 4-vCPU benchmark it was 1st of 21 runners for time to get a machine (1.5 s). Early and experimental."
+      ],
+      "tags": ["Effect TypeScript", "Cloudflare Containers", "CI"]
+    },
+    {
+      "id": "oss-paperless",
+      "name": "paperless",
+      "repo": "RIJUDEVx/paperless",
+      "url": "https://github.com/RIJUDEVx/paperless",
+      "meta": "Nov 2026. Sole author.",
+      "short": "A PDF goes in, an LLM extracts the fields its document type expects with a verbatim quote for each, and a reviewer approves or corrects every value.",
+      "body": [
+        "A PDF goes in. An LLM extracts the fields its document type expects, with a verbatim quote for each one.",
+        "A reviewer approves or corrects every value. A revised PDF only sends back the values that changed."
+      ],
+      "tags": ["TanStack Start", "Hono", "queue worker", "Playwright", "docker compose"]
+    },
+    {
+      "id": "oss-agent-skills",
+      "name": "agent-skills",
+      "repo": "RIJUDEVx/agent-skills",
+      "url": "https://github.com/RIJUDEVx/agent-skills",
+      "meta": "For Claude Code, Codex, OpenCode and T3 Code.",
+      "short": "Skills for coding agents that take work from idea to merged PR: design, build, prove, multi-model review, ship. I write and curate them; some are third-party.",
+      "body": [
+        "Skills for coding agents (Claude Code, Codex, OpenCode, T3 Code) that take work from idea to merged PR: design, build, prove, multi-model review, ship.",
+        "I write and curate them. Some are third-party."
+      ],
+      "tags": ["Agent skills", "Code review", "PR workflow"]
+    }
+  ],
+  "also": [
+    {
+      "id": "work-switch-to-classic",
+      "name": "Switch to Classic",
+      "url": "https://github.com/selegic/switch-to-classic",
+      "shownUrl": "github.com/selegic/switch-to-classic",
+      "short": "One click from Salesforce Lightning to Classic.",
+      "body": ["One click from Salesforce Lightning to Classic."],
+      "tags": ["Salesforce"]
+    }
+  ],
+  "ios": "SwiftUI iOS apps AttentaFit and Attenta Yoga. Both were released and later withdrawn.",
+  "stack": {
+    "backend": ["Node.js", "TypeScript", "Hono", "Express", "PostgreSQL", "Prisma", "Kysely", "MongoDB", "Cloudflare Workers", "Docker", "GitHub Actions", "Python / FastAPI", "AWS", "Google Cloud"],
+    "frontend and mobile": ["React", "TanStack Start", "Angular", "Swift / SwiftUI"]
+  }
+}
